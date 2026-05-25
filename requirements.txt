@@ -1,0 +1,16 @@
+# 数值计算核心（必用）
+numpy==2.2.6
+# 数据处理（加载/处理数据集）
+pandas==2.3.3
+# 信号可视化/绘图（必用）
+matplotlib==3.10.8
+# 科学计算（信号处理）
+scipy==1.15.2
+# 机器学习/模型评估
+scikit-learn==1.7.2
+# 深度学习框架（训练模型）
+torch==2.6.0
+# Jupyter Notebook运行环境
+jupyter==1.0.0
+# Jupyter内核（必用）
+ipykernel==7.2.0
